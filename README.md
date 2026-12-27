@@ -20,6 +20,7 @@ Status: manuscript in preparation. Script comments and file names are in Indones
 | `python/02_analisis.py` | Climatology, trends, lags, partial correlations, prediction skill |
 | `python/03_gambar.py` | Figures 2–7 |
 | `python/04_uji_ketahanan.py` | Robustness checks and effective sample sizes |
+| `python/05_uji_sel_tetangga.py` | Share of land in the wave cells around the island, and the wave analysis repeated at three neighboring cells |
 | `R/01_analisis.R`, `R/02_gambar.R` | Analysis and Figures 2–7 in R |
 | `R_peta_Gambar_1/peta_sel_gelombang.R` | Figure 1 |
 
@@ -37,7 +38,7 @@ R, from the main folder (needs `ggplot2` and `patchwork`):
     Rscript R/01_analisis.R
     Rscript R/02_gambar.R
 
-Figure 1 (needs `ggplot2`, `patchwork` and `ragg`): set `R_peta_Gambar_1` as the working directory and run `peta_sel_gelombang.R`. This script runs without any restricted data.
+Figure 1 (needs `ggplot2`, `patchwork` and `ragg`): set `R_peta_Gambar_1` as the working directory and run `peta_sel_gelombang.R`. This script and `python/05_uji_sel_tetangga.py` run without any restricted data.
 
 **The other scripts stop with a missing-file error unless the restricted files below are placed in `data/mentah/`.**
 
@@ -46,6 +47,7 @@ Figure 1 (needs `ggplot2`, `patchwork` and `ragg`): set `R_peta_Gambar_1` as the
 | File | Content | Source |
 |---|---|---|
 | `gelombang_harian_ERA5_m.csv` | Daily mean and maximum significant wave height (m), cells at 5.5°S, 123.5°E and 6.0°S, 123.0°E | ERA5, through the Open-Meteo marine archive |
+| `gelombang_harian_ERA5_sel_tetangga_m.csv` | The same for three neighboring cells: `ne` 5.0°S, 123.5°E; `sw` 6.0°S, 122.5°E; `se` 6.0°S, 123.5°E | ERA5, through the Open-Meteo marine archive |
 | `angin10m_NCEP_DOE_R2.csv` | Monthly 10 m wind components (m/s) | NCEP–DOE Reanalysis 2, NOAA PSL |
 | `sst_OISST_C.csv` | Monthly sea surface temperature (°C), mean of 5.0–6.25°S, 123–124°E | NOAA OISST v2.1 |
 | `nino34_anomali_NOAA_PSL.csv` | Niño-3.4 anomaly, HadISST1.1 | NOAA PSL |
