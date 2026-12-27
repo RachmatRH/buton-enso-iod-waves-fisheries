@@ -78,4 +78,4 @@ The code was written with the assistance of Claude (Opus 5.6, Anthropic).
 
 ## License
 
-No license has been chosen yet. Until one is added, please ask the repository owner before reusing the code.
+The code is released under the MIT License (see `LICENSE`). The license does not cover the third-party data in `data/mentah/` and `R_peta_Gambar_1/data/`, which keep the terms of their original sources.
