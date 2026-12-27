@@ -35,7 +35,7 @@ ax[1].set_title("Sea: days with maximum significant wave height \u2265 1.0 m, me
 m = pd.read_csv(RAW / "bulan_laporan_masyarakat.csv"); src = list(dict.fromkeys(m.source))
 for _, r in m.iterrows():
     i = src.index(r.source); ax[2].barh(i, 1, left=r.month - 1.5, color=GREY if i == 2 else ORANGE, alpha=.45 if i == 2 else .55, height=.55, edgecolor="white")
-ax[2].set_yticks(range(3), ["Interviews: too rough\nto fish (east season)", "Access-area plan:\nhigh waves", "Access-area plan:\nstorms more frequent"]); ax[2].invert_yaxis()
+ax[2].set_yticks(range(3), ["Interviews: too rough\nto fish (east season)", "Draft 2021 plan:\nhigh waves", "Draft 2021 plan:\nstorms more frequent"]); ax[2].invert_yaxis()
 ax[2].set_title("Community: months reported as limiting fishing"); ax[2].tick_params(axis="y", length=0); ax[2].set_xticks(x, list("JFMAMJJASOND")); ax[2].set_xlim(-.6, 11.6)
 for a, l in zip(ax, "abc"): letter(a, l, -.13)
 save(f, "Figure_2")
