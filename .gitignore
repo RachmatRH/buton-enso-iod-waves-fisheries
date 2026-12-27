@@ -1,0 +1,21 @@
+# Restricted data: never commit
+data/mentah/hujan_bulanan_BMKG_Betoambari_mm.csv
+data/mentah/cek_gelombang_BMKG_vs_ERA5_bulanan_m.csv
+data/mentah/survei_60_nelayan_jumlah_jawaban.csv
+data/mentah/bulan_laporan_masyarakat.csv
+# Derived files that contain rainfall amounts
+data/turunan/gambar2_klimatologi.csv
+data/turunan/gambar3a_hujan_tahunan.csv
+data/turunan/gambar5_titik_musiman.csv
+data/turunan/tabel2_komposit.csv
+data/turunan_R/
+# Outputs and local files
+data/unduhan_baru/
+gambar_python/
+gambar_R/
+R_peta_Gambar_1/*.png
+*.docx
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/
