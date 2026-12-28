@@ -63,7 +63,7 @@ Each source keeps its own terms of use.
 | `hujan_bulanan_BMKG_Betoambari_mm.csv` | `year`, `Jan` … `Dec` (mm) | Held by BMKG; request it from https://dataonline.bmkg.go.id |
 | `cek_gelombang_BMKG_vs_ERA5_bulanan_m.csv` | `date`, `BMKG_east`, `BMKG_south`, `file`, `ERA5_east`, `ERA5_south` | Contains BMKG wave fields |
 | `survei_60_nelayan_jumlah_jawaban.csv` | `item`, `no_rarely`, `sometimes`, `yes_often` | Survey counts; available on reasonable request |
-| `bulan_laporan_masyarakat.csv` | `source`, `month` | Taken from interviews and a draft local plan |
+| `bulan_laporan_masyarakat.csv` | `source`, `month` | Taken from interviews and focus groups |
 
 Derived files that contain rainfall amounts are left out for the same reason.
 
