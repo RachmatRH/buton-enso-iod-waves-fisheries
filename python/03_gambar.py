@@ -24,7 +24,7 @@ def heat(a, A, star, lim, white):
 
 # ---------- Gambar 2
 c = pd.read_csv(DER / "gambar2_klimatologi.csv"); x = np.arange(12)
-f, ax = plt.subplots(3, 1, figsize=(6.6, 5.6), layout="constrained", sharex=True, gridspec_kw=dict(height_ratios=[1.15, 1.15, .75]))
+f, ax = plt.subplots(3, 1, figsize=(6.6, 5.0), layout="constrained", sharex=True, gridspec_kw=dict(height_ratios=[1.15, 1.15, .28]))
 g = c[c.variable == "rain_mm"]; ax[0].bar(x, g["mean"], color=LIGHT, edgecolor=BLUE, lw=.8, width=.7)
 ax[0].errorbar(x, g["mean"], yerr=np.minimum(g.sd, g["mean"]), fmt="none", ecolor=GREY, lw=.8, capsize=2)
 ax[0].set_ylabel("Rainfall (mm month$^{-1}$)"); ax[0].set_title("Land: monthly rainfall, mean \u00b1 SD")
@@ -34,8 +34,8 @@ ax[1].set_ylabel("Rough-sea days\nper month"); ax[1].set_ylim(0, 28); ax[1].lege
 ax[1].set_title("Sea: days with maximum significant wave height \u2265 1.0 m, mean \u00b1 SD")
 m = pd.read_csv(RAW / "bulan_laporan_masyarakat.csv"); src = list(dict.fromkeys(m.source))
 for _, r in m.iterrows():
-    i = src.index(r.source); ax[2].barh(i, 1, left=r.month - 1.5, color=GREY if i == 2 else ORANGE, alpha=.45 if i == 2 else .55, height=.55, edgecolor="white")
-ax[2].set_yticks(range(3), ["Interviews: too rough\nto fish (east season)", "Draft 2021 plan:\nhigh waves", "Draft 2021 plan:\nstorms more frequent"]); ax[2].invert_yaxis()
+    i = src.index(r.source); ax[2].barh(i, 1, left=r.month - 1.5, color=ORANGE, alpha=.55, height=.55, edgecolor="white")
+ax[2].set_yticks([0], ["Interviews: too rough\nto fish (east season)"]); ax[2].set_ylim(.5, -.5)
 ax[2].set_title("Community: months reported as limiting fishing"); ax[2].tick_params(axis="y", length=0); ax[2].set_xticks(x, list("JFMAMJJASOND")); ax[2].set_xlim(-.6, 11.6)
 for a, l in zip(ax, "abc"): letter(a, l, -.13)
 save(f, "Figure_2")
