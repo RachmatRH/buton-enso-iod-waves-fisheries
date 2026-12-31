@@ -22,6 +22,7 @@ Status: manuscript in preparation. Script comments and file names are in Indones
 | `python/04_uji_ketahanan.py` | Robustness checks and effective sample sizes |
 | `python/05_uji_sel_tetangga.py` | Share of land in the wave cells around the island, and the wave analysis repeated at three neighboring cells |
 | `python/06_uji_hari_dan_jeda.py` | Year-to-year stability of the rough season, index effects in rough-sea days, rainfall–wave correlations, and skill with index data one month late |
+| `python/07_uji_stabilitas.py` | Partial correlations in two halves of the record, permutation tests with Benjamini–Hochberg adjustment for the 36 skill scores, split-sample skill, and effects at wave thresholds of 0.75 and 1.25 m |
 | `R/01_analisis.R`, `R/02_gambar.R` | Analysis and Figures 2–7 in R |
 | `R_peta_Gambar_1/peta_sel_gelombang.R` | Figure 1 |
 
@@ -34,6 +35,7 @@ Python, from the main folder:
     python python/03_gambar.py
     python python/04_uji_ketahanan.py
     python python/06_uji_hari_dan_jeda.py
+    python python/07_uji_stabilitas.py
 
 R, from the main folder (needs `ggplot2` and `patchwork`):
 
